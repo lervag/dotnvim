@@ -24,8 +24,15 @@ vim.g.flog_default_opts = {
   date = "format:%Y-%m-%d %H:%M",
 }
 
-vim.g.rooter_patterns =
-  { ".git", ".hg", ".bzr", ".svn", "build.sbt", "pyproject.toml" }
+vim.g.rooter_patterns = {
+  ".git",
+  ".hg",
+  ".bzr",
+  ".svn",
+  "build.sbt",
+  "pyproject.toml",
+  "Cargo.toml",
+}
 vim.g.rooter_silent_chdir = 1
 
 require("lervag.util").load_delayed(function()

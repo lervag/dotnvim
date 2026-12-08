@@ -16,7 +16,7 @@ require("lervag.util").load_delayed(function()
         provider = "mistral",
         chat = true,
         command = true,
-        model = { model = "mistral-large-2512" },
+        model = { model = "mistral-large-4-0" },
         max_tokens = 4096,
         system_prompt = "You are a general AI assistant.\n\n"
           .. "When responding, please:\n\n"
