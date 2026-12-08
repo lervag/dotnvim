@@ -37,7 +37,7 @@
       "src": "https://github.com/hrsh7th/cmp-path"
     },
     "conform.nvim": {
-      "rev": "016802de402556da54c36bd7359b441266b01cdd",
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "convy.nvim": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/Necrom4/convy.nvim"
     },
     "csvview.nvim": {
-      "rev": "f190de76d2eca0380ddcb2425cd582d740699b55",
+      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "ctrlsf.vim": {
@@ -53,7 +53,7 @@
       "src": "https://github.com/dyng/ctrlsf.vim"
     },
     "d2-vim": {
-      "rev": "a950f1a276506ac4bbc274dd65ba98b15a1d490d",
+      "rev": "a11827c6100d9d2f7419877433e0d49a1f27ba6d",
       "src": "https://github.com/terrastruct/d2-vim"
     },
     "dadbod-grip.nvim": {
@@ -65,15 +65,15 @@
       "src": "https://github.com/monaqa/dial.nvim"
     },
     "diffs.nvim": {
-      "rev": "e313128621848cb6a244beb687272c1d542fb580",
+      "rev": "ceb2ce26fe65e652201362c0969f95747eaf31ce",
       "src": "https://forge.barrettruth.com/barrettruth/diffs.nvim"
     },
     "diffview-plus.nvim": {
-      "rev": "6b51ca09103ca24ad11da718c83800203ab48138",
+      "rev": "29fa8798d04d4d646e42da7c6cb891bab55e5c89",
       "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
     },
     "emoji.nvim": {
-      "rev": "c5f1f2b2f84e93a14361ea4a13f2f72f70c013b6",
+      "rev": "b3307bbf1e4bf4eb940e44f5546222f6fddd3706",
       "src": "https://github.com/Allaman/emoji.nvim"
     },
     "file-line": {
@@ -89,7 +89,7 @@
       "src": "https://github.com/Robitx/gp.nvim"
     },
     "helpful.vim": {
-      "rev": "b53e55c17f4118eba78a4a1d1fcedf1b2ab41763",
+      "rev": "740762002409e6b53f4c5e361ca07213133873b2",
       "src": "https://github.com/tweekmonster/helpful.vim"
     },
     "img-clip.nvim": {
@@ -145,7 +145,7 @@
       "src": "https://github.com/nvim-mini/mini.notify"
     },
     "mini.operators": {
-      "rev": "4d4f06fa2147dcbf04dd37b8dd205c61165b8cfd",
+      "rev": "9d6bbc6bd6280e0feec1183ce6606baa076b8ff5",
       "src": "https://github.com/nvim-mini/mini.operators"
     },
     "mini.snippets": {
@@ -173,7 +173,7 @@
       "src": "https://github.com/LiadOz/nvim-dap-repl-highlights"
     },
     "nvim-dap-view": {
-      "rev": "1c3b9cc295303fc173f24d442739a8557e23e987",
+      "rev": "427c1d8799746be55c8d914ebd76b6d7c7e72969",
       "src": "https://github.com/igorlfs/nvim-dap-view"
     },
     "nvim-dap-virtual-text": {
@@ -193,11 +193,11 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-metals": {
-      "rev": "a4b20656bf1014404dd63bf9fd5f22fcc50fee52",
+      "rev": "6b63c1c43613bcd5434cc01b0425fe0b5c02ba7f",
       "src": "https://github.com/scalameta/nvim-metals"
     },
     "nvim-rulebook": {
@@ -205,7 +205,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "ff9ed1238a7ddc18bdce65b5ef94e62b441fb5f1",
+      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "one-small-step-for-vimkind": {
@@ -213,7 +213,7 @@
       "src": "https://github.com/jbyuki/one-small-step-for-vimkind"
     },
     "quicker.nvim": {
-      "rev": "4a6883cb13fe097a20a046eb55f6dffd239276e3",
+      "rev": "1f2d24cba52d2cd6ab48a99a8a62df7e67a9cb69",
       "src": "https://github.com/stevearc/quicker.nvim"
     },
     "snacks.nvim": {
@@ -257,7 +257,7 @@
       "src": "https://github.com/kristijanhusak/vim-dadbod-completion"
     },
     "vim-dadbod-ui": {
-      "rev": "afd07819d8efcefc3317205b855ad4e3513b0011",
+      "rev": "0295f0360f9f6eace055a4897e1b288ac1a6722d",
       "src": "https://github.com/kristijanhusak/vim-dadbod-ui"
     },
     "vim-easy-align": {
@@ -313,7 +313,7 @@
       "src": "https://github.com/tridactyl/vim-tridactyl"
     },
     "vimtex": {
-      "rev": "8787e6d030e9aee63dbe8b445862358a93b421bb",
+      "rev": "42873e106035627818982e739faf124a660d84d8",
       "src": "https://github.com/lervag/vimtex"
     },
     "wezterm-types": {
@@ -325,7 +325,7 @@
       "src": "https://github.com/lervag/wiki-ft.vim"
     },
     "wiki.vim": {
-      "rev": "3021bec65922dd571631ff3017003f2179a16ec1",
+      "rev": "5064c118757ecaaf9c144a424e8f8a1fdfff57ae",
       "src": "https://github.com/lervag/wiki.vim"
     },
     "yeet.nvim": {
