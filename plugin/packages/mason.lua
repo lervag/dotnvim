@@ -28,7 +28,6 @@ require("lervag.util").load_delayed(function()
       "html-lsp",
       "json-lsp",
       "kotlin-lsp",
-      "kulala-fmt",
       "markdown-toc",
       "markdownlint",
       "pyrefly",

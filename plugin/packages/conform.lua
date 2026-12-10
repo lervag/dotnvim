@@ -1,17 +1,9 @@
 vim.pack.add { "https://github.com/stevearc/conform.nvim" }
 
 require("conform").setup {
-  formatters = {
-    kulala = {
-      command = "kulala-fmt",
-      args = { "format", "$FILENAME" },
-      stdin = false,
-    },
-  },
   formatters_by_ft = {
     graphql = { "prettierd" },
     groovy = { "npm-groovy-lint" },
-    http = { "kulala" },
     javascript = { "prettierd" },
     javascriptreact = { "prettierd" },
     json = { "prettierd" },
