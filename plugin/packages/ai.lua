@@ -10,7 +10,7 @@ require("lervag.util").load_delayed(function()
       openai = { disable = true },
       mistral = {
         endpoint = "https://api.mistral.ai/v1/chat/completions",
-        secret = os.getenv "MISTRAL_API_KEY",
+        secret = { "pass", "mistral-api-key" },
       },
     },
     agents = {
