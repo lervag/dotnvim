@@ -96,7 +96,7 @@ function M.handler_readfile(_, result)
     return nil, { code = -32602, message = "Invalid path parameter" }
   end
 
-  local file_path = vim.uri_to_fname(result.path)
+  local file_path = vim.uri.to_fname(result.path)
   if vim.fn.filereadable(file_path) == 1 then
     local f = assert(io.open(file_path, "r"))
     local text = f:read "*a"

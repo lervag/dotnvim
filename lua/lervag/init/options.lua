@@ -1,8 +1,11 @@
+---@diagnostic disable: assign-type-mismatch
+-- TODO: Remove when upstream types for vim.o accept tables (nvim 0.13 dev)
+
 -- {{{1 Misc
 
-vim.opt.shada = { "!", "'10000", "<50", "s50", "h" }
+vim.o.shada = { "!", "'10000", "<50", "s50", "h" }
 vim.o.inccommand = "nosplit"
-vim.opt.tags = { "tags;~", ".tags;~" }
+vim.o.tags = { "tags;~", ".tags;~" }
 vim.o.path = ".,,"
 vim.opt.wildignore:append {
   "*.o",
@@ -15,7 +18,7 @@ vim.opt.wildignore:append {
   ".svn/*",
   "CVS/*",
 }
-vim.opt.diffopt = {
+vim.o.diffopt = {
   "internal",
   "filler",
   "vertical",
@@ -34,7 +37,7 @@ vim.opt.diffopt = {
 vim.o.swapfile = false
 vim.o.undofile = true
 vim.o.backup = true
-vim.o.backupdir = vim.env.HOME .. "/.local/share/nvim/backup//"
+vim.o.backupdir = "~/.local/share/nvim/backup//"
 
 -- {{{1 Behaviour
 
@@ -59,28 +62,28 @@ vim.o.jumpoptions = "stack"
 
 -- {{{1 Completion
 
-vim.opt.wildmode = { "longest:full", "full" }
+vim.o.wildmode = { "longest:full", "full" }
 vim.o.wildcharm = 26 -- char2nr(ctrl-z)
 vim.opt.complete:append { "U", "s", "k", "kspell", "]" }
-vim.opt.completeopt = { "menuone", "noinsert", "noselect" }
+vim.o.completeopt = { "menuone", "noinsert", "noselect" }
 vim.o.pumwidth = 35
 
 -- {{{1 Spell checking
 
 vim.o.spelllang = "en_gb"
-vim.o.thesaurus = vim.env.HOME .. "/.config/nvim/spell/thesaurus-en.txt"
+vim.o.thesaurus = "~/.config/nvim/spell/thesaurus-en.txt"
 
 -- {{{1 Presentation
 
 vim.o.list = true
-vim.opt.listchars = {
+vim.o.listchars = {
   tab = "▸ ",
   nbsp = "␣",
   trail = " ",
   extends = "⋯",
   precedes = "⋯",
 }
-vim.opt.fillchars = {
+vim.o.fillchars = {
   fold = " ",
   diff = "╱",
   foldclose = "╶",
@@ -101,7 +104,7 @@ vim.o.showmode = false
 
 vim.o.foldcolumn = "0"
 vim.o.foldtext = ""
-vim.o.signcolumn = "auto:1-4" ---@diagnostic disable-line: assign-type-mismatch
+vim.o.signcolumn = "auto:1-4"
 
 -- {{{1 Indentation
 
@@ -132,7 +135,7 @@ vim.o.winwidth = 70
 vim.o.termguicolors = true
 vim.o.tabline = "%!v:lua.require('lervag.statusline').tabline()"
 vim.o.statusline = "%!v:lua.require('lervag.statusline').statusline()"
-vim.opt.guicursor = {
+vim.o.guicursor = {
   "a:block",
   "n:Cursor",
   "o-c:iCursor",
@@ -146,13 +149,8 @@ vim.cmd.colorscheme "solarized_custom"
 
 -- {{{1 Filetype plugins
 
-vim.g.loaded_gzip = 1
 vim.g.loaded_matchit = 1
 vim.g.loaded_matchparen = 1
-vim.g.loaded_tar = 1
-vim.g.loaded_tarPlugin = 1
-vim.g.loaded_zip = 1
-vim.g.loaded_zipPlugin = 1
 
 vim.g.loaded_node_provider = 0
 vim.g.loaded_perl_provider = 0

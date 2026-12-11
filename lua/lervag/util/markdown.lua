@@ -5,7 +5,7 @@ local M = {}
 ---@param col integer
 ---@return boolean
 local function is_code(lnum, col)
-  local captures = vim.treesitter.get_captures_at_pos(0, lnum - 1, col)
+  local captures = vim.treesitter.get_captures(0, { lnum - 1, col })
   return captures[1] ~= nil and captures[1].capture == "markup.raw.block"
 end
 
