@@ -2,38 +2,24 @@ local parts = require "lervag.statusline.parts"
 local ctx = require "lervag.statusline.context"
 local ui = require "lervag.statusline.ui"
 
+local tex_icons = {
+  [-1] = "tex_off",
+  [0] = "tex_off",
+  [1] = "tex_compiling",
+  [2] = "tex_ok",
+  [3] = "tex_failed",
+}
+
 local filetypes = {}
-
----@class VimtexCompiler
----@field status? int
-
----@class Vimtex
----@field compiler VimtexCompiler
 
 ---@return string
 function filetypes.tex()
-  ---@diagnostic disable-next-line: assign-type-mismatch
-  ---@type boolean, Vimtex
-  local ok, vimtex = pcall(vim.api.nvim_buf_get_var, ctx.active_bufnr, "vimtex")
-  if not ok then
-    return ""
-  end
-
-  local statuses = {
-    "tex_off",
-    "tex_off",
-    "tex_compiling",
-    "tex_ok",
-    "tex_failed",
-  }
-
-  local status = ""
-  if vimtex.compiler.status and statuses[vimtex.compiler.status + 2] then
-    status = ui.icon(statuses[vimtex.compiler.status + 2])
-  end
+  local status =
+    vim.tbl_get(vim.b[ctx.active_bufnr], "vimtex", "compiler", "status")
+  local icon = tex_icons[status]
 
   return table.concat {
-    status,
+    icon and ui.icon(icon) or "",
     parts.filename(),
     parts.common(),
     "%=",
@@ -44,10 +30,10 @@ end
 
 function filetypes.wiki()
   local name = vim.fn.fnamemodify(ctx.active_name, ":t:r")
-  local _, wiki = pcall(vim.api.nvim_buf_get_var, ctx.active_bufnr, "wiki")
+  local in_journal = vim.tbl_get(vim.b[ctx.active_bufnr], "wiki", "in_journal")
 
   return table.concat {
-    ui.icon(wiki and wiki.in_journal == 1 and "journal" or "wiki"),
+    ui.icon(in_journal == 1 and "journal" or "wiki"),
     ui.colorize_active(name, "gold"),
     parts.wiki_broken_links(),
     parts.common(),
