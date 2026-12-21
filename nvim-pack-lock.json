@@ -45,7 +45,7 @@
       "src": "https://github.com/Necrom4/convy.nvim"
     },
     "csvview.nvim": {
-      "rev": "41b68cfa41ba587cce9dba48c047f4ca0befa02d",
+      "rev": "f61cdcd2053f23df2620cc4f2c6b15bcd19725fa",
       "src": "https://github.com/hat0uma/csvview.nvim"
     },
     "ctrlsf.vim": {
@@ -53,7 +53,7 @@
       "src": "https://github.com/dyng/ctrlsf.vim"
     },
     "d2-vim": {
-      "rev": "a11827c6100d9d2f7419877433e0d49a1f27ba6d",
+      "rev": "61c77605c20065c2b6fbd4021a55f9d8b326aee4",
       "src": "https://github.com/terrastruct/d2-vim"
     },
     "dadbod-grip.nvim": {
@@ -65,15 +65,15 @@
       "src": "https://github.com/monaqa/dial.nvim"
     },
     "diffs.nvim": {
-      "rev": "ceb2ce26fe65e652201362c0969f95747eaf31ce",
+      "rev": "ab50de2f858030b8b4fc68870db79cd5c45f5a05",
       "src": "https://forge.barrettruth.com/barrettruth/diffs.nvim"
     },
     "diffview-plus.nvim": {
-      "rev": "a64565c39065e0e665766c3bac535ee8dfb3b2d0",
+      "rev": "1b6da475fb7dc37f3182b2f9491de0d2c49dcfc1",
       "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
     },
     "emoji.nvim": {
-      "rev": "c31818ec80fb9965289ef08c8ba91e3531ebe084",
+      "rev": "9a7b748db5c7531a52eb975bcedcc00e66ec6370",
       "src": "https://github.com/Allaman/emoji.nvim"
     },
     "file-line": {
@@ -89,7 +89,7 @@
       "src": "https://github.com/Robitx/gp.nvim"
     },
     "helpful.vim": {
-      "rev": "5090445aefc2fdf50a9868dc37f7b0979f14e11e",
+      "rev": "83b2ad2f19fff1de20926a2223b05cb06cff5f8d",
       "src": "https://github.com/tweekmonster/helpful.vim"
     },
     "img-clip.nvim": {
@@ -173,7 +173,7 @@
       "src": "https://github.com/LiadOz/nvim-dap-repl-highlights"
     },
     "nvim-dap-view": {
-      "rev": "0d5e27fc6ce2b1cb92f988b33cd83114c8187f44",
+      "rev": "e5a14a9dbbf8ffe53b590adcc097a8e7f3dd4d60",
       "src": "https://github.com/igorlfs/nvim-dap-view"
     },
     "nvim-dap-virtual-text": {
@@ -193,7 +193,7 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
+      "rev": "69e09c3172550c5c345ebdde6e57e9967733c0d9",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-metals": {
@@ -205,7 +205,7 @@
       "src": "https://github.com/chrisgrieser/nvim-rulebook"
     },
     "nvim-treesitter": {
-      "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
+      "rev": "ac130d8d0b6bbcd7e1bb77c350790739557b224b",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "one-small-step-for-vimkind": {
@@ -221,7 +221,7 @@
       "src": "https://github.com/folke/snacks.nvim"
     },
     "sort.nvim": {
-      "rev": "fa6318fc6676294bff0fd56ae8e8f9552be1ac7e",
+      "rev": "125346462ee0e54a252f0e65e865f929a92cc4e9",
       "src": "https://github.com/sQVe/sort.nvim"
     },
     "sqlua.nvim": {
@@ -237,7 +237,7 @@
       "src": "https://github.com/rachartier/tiny-inline-diagnostic.nvim"
     },
     "tree-sitter-d2": {
-      "rev": "7bba28221d8c466d28b725124494bf89219326fd",
+      "rev": "6268cff492e3e5579a30ae81feffbe7e222f0a04",
       "src": "https://github.com/ravsii/tree-sitter-d2"
     },
     "vim-apathy": {
@@ -257,7 +257,7 @@
       "src": "https://github.com/kristijanhusak/vim-dadbod-completion"
     },
     "vim-dadbod-ui": {
-      "rev": "0295f0360f9f6eace055a4897e1b288ac1a6722d",
+      "rev": "1edcd6540ef1b248909734d48db05ed902666d93",
       "src": "https://github.com/kristijanhusak/vim-dadbod-ui"
     },
     "vim-easy-align": {
@@ -313,7 +313,7 @@
       "src": "https://github.com/tridactyl/vim-tridactyl"
     },
     "vimtex": {
-      "rev": "6a46014652b57e62b7b40417ccd1f3214496d0c8",
+      "rev": "daf575db25140aea53506dd4df4bb184d267f509",
       "src": "https://github.com/lervag/vimtex"
     },
     "wezterm-types": {
@@ -325,7 +325,7 @@
       "src": "https://github.com/lervag/wiki-ft.vim"
     },
     "wiki.vim": {
-      "rev": "26d2939c0cc446819d4540fabddf79525b356bbf",
+      "rev": "529a10693e09e06fd87cf4cdf88690bf114b0695",
       "src": "https://github.com/lervag/wiki.vim"
     },
     "yeet.nvim": {
